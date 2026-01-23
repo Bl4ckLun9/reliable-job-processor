@@ -1,12 +1,14 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{A7669D9D-CD7F-4930-8A32-8AA2E64B8A8E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rjp.Domain", "Rjp.Domain\Rjp.Domain.csproj", "{A7669D9D-CD7F-4930-8A32-8AA2E64B8A8E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infrastructure", "Infrastructure\Infrastructure.csproj", "{FAF2F5FF-449D-4634-ACE4-239630A2196A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rjp.Infrastructure", "Rjp.Infrastructure\Rjp.Infrastructure.csproj", "{FAF2F5FF-449D-4634-ACE4-239630A2196A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API", "API\API.csproj", "{6F18CCB4-B2BB-449E-BCD3-2F9CB5B09BF4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rjp.API", "Rjp.API\Rjp.API.csproj", "{6F18CCB4-B2BB-449E-BCD3-2F9CB5B09BF4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Worker", "Worker\Worker.csproj", "{F2F70E54-7ACF-4CB6-846F-07FA212C4A5A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rjp.Worker", "Rjp.Worker\Rjp.Worker.csproj", "{F2F70E54-7ACF-4CB6-846F-07FA212C4A5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rjp.Application", "Rjp.Application\Rjp.Application.csproj", "{6B706120-11E3-4EC9-AFD8-E9556A1178A1}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -30,5 +32,9 @@ Global
 		{F2F70E54-7ACF-4CB6-846F-07FA212C4A5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F2F70E54-7ACF-4CB6-846F-07FA212C4A5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F2F70E54-7ACF-4CB6-846F-07FA212C4A5A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B706120-11E3-4EC9-AFD8-E9556A1178A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B706120-11E3-4EC9-AFD8-E9556A1178A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B706120-11E3-4EC9-AFD8-E9556A1178A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B706120-11E3-4EC9-AFD8-E9556A1178A1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

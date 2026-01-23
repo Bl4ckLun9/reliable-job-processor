@@ -12,8 +12,8 @@
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\Domain\Domain.csproj" />
-      <ProjectReference Include="..\Infrastructure\Infrastructure.csproj" />
+      <ProjectReference Include="..\Rjp.Domain\Rjp.Domain.csproj" />
+      <ProjectReference Include="..\Rjp.Infrastructure\Rjp.Infrastructure.csproj" />
     </ItemGroup>
 
 </Project>

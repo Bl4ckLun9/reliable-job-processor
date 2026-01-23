@@ -1,7 +1,7 @@
-using Worker;
+using Rjp.Worker;
 
 var builder = Host.CreateApplicationBuilder(args);
-builder.Services.AddHostedService<Worker.Worker>();
+builder.Services.AddHostedService<Rjp.Worker.Worker>();
 
 var host = builder.Build();
 host.Run();
