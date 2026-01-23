@@ -7,6 +7,7 @@
     </PropertyGroup>
 
     <ItemGroup>
+      <ProjectReference Include="..\Rjp.Application\Rjp.Application.csproj" />
       <ProjectReference Include="..\Rjp.Domain\Rjp.Domain.csproj" />
     </ItemGroup>
 
